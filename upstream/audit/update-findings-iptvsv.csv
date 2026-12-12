@@ -50,7 +50,7 @@ Deportes TVC HD [Opc.3],Honduras,http://45.167.1.137:8000/play/a02x,no-https;ip-
 Telecadena 7y4 SD (Nacional) [Opc.1],Honduras,http://186.33.0.57:8000/play/a04v/index.m3u8,no-https;ip-directa
 Telecadena 7y4 SD (Nacional) [Opc.2],Honduras,http://45.228.234.62:8000/play/a069/index.m3u8,no-https;ip-directa
 Azteca Honduras HD,Honduras,http://168.228.44.241:9997/play/a02k/index.m3u8,no-https;ip-directa
-Azteca Honduras HD [Opc.2],Honduras,http://179.63.148.236:8001/play/a04x/index.m3u8,no-https;ip-directa
+Azteca Honduras HD [Opc.2],Honduras,http://45.226.205.107:48000/play/a046/index.m3u8,no-https;ip-directa
 Azteca Honduras HD [Opc.3],Honduras,http://190.97.183.101:8028/play/a16p/index.m3u8,no-https;ip-directa
 Canal 4 Repretel SD  (Nacional)[Opc.2],Costa Rica,http://45.186.106.207:8000/play/a09t/index.m3u8,no-https;ip-directa
 Canal 4 Repretel SD  (Nacional)[Opc.3],Costa Rica,http://45.228.234.62:8000/play/a04w/index.m3u8,no-https;ip-directa
@@ -73,16 +73,16 @@ Las Estrellas HD (Nacional)[V2](Opc.2),México,http://205.235.6.29:8000/play/a0z
 Las Estrellas HD (Nacional)[V2](Opc.3),México,http://200.59.191.177:8000/play/a0pc/index.m3u8?hls,no-https;ip-directa
 Las Estrellas SD (Nacional)[V2](Opc.4),México,http://186.148.196.100:8000/play/a01g,no-https;ip-directa
 Las Estrellas HD (Nacional)[V3],México,http://45.167.2.101:8000/play/a0pk/index.m3u8,no-https;ip-directa
-Canal 5 HD (Nacional)[Opc. 1],México,http://45.172.92.111:8000/play/a0n6/index.m3u8,no-https;ip-directa
+Canal 5 HD (Nacional),México,http://190.61.101.11:7050/play/a098/index.m3u8?hls,no-https;ip-directa
 Canal 5 HD (Nacional)[Opc. 2],México,http://45.5.118.152:8000/play/a03i/index.m3u8,no-https;ip-directa
-Canal 5 HD (Nacional)[Opc. 3],México,http://168.228.44.241:9997/play/AZTECA7/index.m3u8,no-https;ip-directa
-Canal 5 SD (Nacional)[Opc. 4],México,http://45.172.92.111:8000/play/a0fl/index.m3u8,no-https;ip-directa
+Canal 5 HD (Nacional)[Opc. 3],México,http://168.228.44.241:9997/play/a00z/index.m3u8,no-https;ip-directa
+Canal 5 SD (Nacional)[Opc. 4],México,http://200.115.120.1:8000/play/ca109/index.m3u8,no-https;ip-directa
 Canal 5 SD (Nacional)[Opc.5],México,http://38.65.175.87:8000/play/a0fl/index.m3u8u?hls,no-https;ip-directa
-Azteca 7 HD  (México)[Opc. 1],México,http://201.174.175.3:8000/play/a0kl/index.m3u8?hls,no-https;ip-directa
+Azteca 7 HD  (México),México,http://201.174.175.3:8000/play/a0kl/index.m3u8?hls,no-https;ip-directa
 Azteca 7 HD  (México)[Opc. 2],México,http://190.61.101.11:7050/play/a09b/index.m3u8?hls,no-https;ip-directa
 Azteca 7 HD  (México)[Opc. 3],México,http://45.5.117.57:8200/play/a04u/index.m3u8,no-https;ip-directa
 Azteca 7 SD  (México)[Opc. 4],México,http://45.171.64.30:2000/play/a08z/index.m3u8,no-https;ip-directa
-Azteca 7 SD  (México)[Opc. 5],México,http://45.172.92.111:8000/play/a0fm/index.m3u8,no-https;ip-directa
+Azteca 7 HD  (México)[Opc. 5],México,http://168.228.44.241:9997/play/AZTECA7/index.m3u8,no-https;ip-directa
 RCN HD,Colombia,http://181.78.8.199:8000/play/a09l/index.m3u8,no-https;ip-directa
 RCN SD [Opc.2],Colombia,http://181.78.8.199:8000/play/a0az/index.m3u8,no-https;ip-directa
 RCN HD [Opc.3],Colombia,http://181.78.21.171:8000/play/a043/index.m3u8,no-https;ip-directa
@@ -376,7 +376,7 @@ Cine Latino SD (Opc.3),Cine / Películas Premium,http://190.61.101.11:7050/play/
 Golden SD,Cine / Películas Premium,http://181.224.255.210:8001/play/a0qv/index.m3u8?hls,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 Golden SD (Opc.2),Cine / Películas Premium,http://45.167.1.136:8000/play/a02r,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 Golden SD (Opc.3),Cine / Películas Premium,http://186.33.1.71:8000/play/a0jv/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
-Golden EDGE SD,Cine / Películas Premium,http://157.100.9.51:8000/play/a1yk,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
+Golden EDGE HD,Cine / Películas Premium,http://181.78.61.202:8000/play/a02s,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 Golden EDGE HD (Opc.2),Cine / Películas Premium,http://38.224.48.4:8000/play/a0s3/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 Golden EDGE HD (Opc.3),Cine / Películas Premium,http://181.78.8.199:8000/play/a0ab/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 Golden Premiere,Cine / Películas Premium,http://45.186.106.207:8000/play/a06v/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
@@ -392,7 +392,7 @@ Space HD,Cine / Películas Premium,http://45.228.234.62:8000/play/a06x/index.m3u
 Space HD [Opc.2],Cine / Películas Premium,http://201.240.104.137:8000/play/space/index.m3u8,no-https;ip-directa;vod-no-autorizado
 Space HD [Opc.3],Cine / Películas Premium,http://45.130.161.15:8000/play/a04l/index.m3u8,no-https;ip-directa;vod-no-autorizado
 STAR Channel HD,Cine / Películas Premium,http://186.148.196.67:8800/play/a0gx,no-https;ip-directa;vod-no-autorizado
-STAR Channel HD [EN/LAT] [Opc.2],Cine / Películas Premium,http://186.33.24.156:8000/play/a0gh/index.m3u8,no-https;ip-directa;vod-no-autorizado
+STAR Channel HD [EN/LAT] [Opc.2],Cine / Películas Premium,http://190.119.112.28:8000/play/a06p/index.m3u8,no-https;ip-directa;vod-no-autorizado
 STAR Channel HD [Opc.3],Cine / Películas Premium,http://186.148.196.51:8000/play/a01x,no-https;ip-directa;vod-no-autorizado
 FX SD,Cine / Películas Premium,http://45.186.106.207:8000/play/a00y/index.m3u8,no-https;ip-directa;vod-no-autorizado
 FX HD [Opc.2],Cine / Películas Premium,http://181.224.255.210:8001/play/a0ge/index.m3u8?hls,no-https;ip-directa;vod-no-autorizado
@@ -426,9 +426,9 @@ FMH FlashBack,Cine / Películas Premium,http://201.186.41.99:8001/play/a06m/inde
 FMH Movies,Cine / Películas Premium,http://45.186.254.75:8000/play/a07j/index.m3u8,no-https;ip-directa;vod-no-autorizado
 FMH Movies [Opc.2],Cine / Películas Premium,http://201.186.41.99:8001/play/a06e/index.m3u8,no-https;ip-directa;vod-no-autorizado
 FMH Movies [Opc.3],Cine / Películas Premium,http://38.210.105.10:8000/play/a07s/index.m3u8,no-https;ip-directa;vod-no-autorizado
-FMH Family,Cine / Películas Premium,http://186.148.196.100:8000/play/a01z,no-https;ip-directa;vod-no-autorizado
+FMH Family,Cine / Películas Premium,http://201.186.41.99:8001/play/a06h/index.m3u8,no-https;ip-directa;vod-no-autorizado
 FMH Family [Opc.2],Cine / Películas Premium,http://181.78.21.171:8000/play/a09b/index.m3u8,no-https;ip-directa;vod-no-autorizado
-FMH Family [Opc.3],Cine / Películas Premium,http://201.186.41.99:8001/play/a06h/index.m3u8,no-https;ip-directa;vod-no-autorizado
+FMH Family [Opc.3],Cine / Películas Premium,http://38.3.176.165:15002/play/a039/index.m3u8,no-https;ip-directa;vod-no-autorizado
 Panico TV,Cine / Películas Premium,http://181.78.8.199:8000/play/a0bt/index.m3u8,no-https;ip-directa;vod-no-autorizado
 Panico TV [Opc.2],Cine / Películas Premium,http://181.78.78.66:8000/play/a0g1,no-https;ip-directa;vod-no-autorizado
 Panico TV [Opc.3],Cine / Películas Premium,http://186.33.40.97:8789/play/39,no-https;ip-directa;vod-no-autorizado
@@ -639,6 +639,9 @@ UPEA TV [No 24/7](El Alto),Entretenimiento / Cine / Series,https://tvstream.upea
 RN Televisión [No 24/7] (Perú - Yurimaguas - Loreto),Entretenimiento / Cine / Series,https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8,vod-no-autorizado
 Visión NDV [No 24/7](Perú - Pucallpa),Entretenimiento / Cine / Series,https://soportedvb.click:3891/live/visionndvlive.m3u8,vod-no-autorizado
 Teleselva [No 24/7] (Perú - Satipo - Junín),Entretenimiento / Cine / Series,https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8,vod-no-autorizado
+Super Cable (Costa Rica - Grecia),Entretenimiento / Cine / Series,http://191.102.39.254:5000/live/5up3r5/playlist.m3u8,no-https;ip-directa;vod-no-autorizado
+NSTV (Cúcuta / Norte de Santander / Colombia),Entretenimiento / Cine / Series,https://vcp3.myplaytv.com/nstv/nstv/playlist.m3u8,vod-no-autorizado
+Pituco TV [No 24/7],Entretenimiento / Cine / Series,https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8,vod-no-autorizado
 La Nueva Radio TV 97.7 [No 24/7](Ecuador - Imbabura),Entretenimiento / Cine / Series,https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8,vod-no-autorizado
 Bayres TV [No 24/7] (Argentina),Entretenimiento / Cine / Series,https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8,vod-no-autorizado
 Visión Dorada TV [No 24/7] (Colombia - La Dorada - Caldas ),Entretenimiento / Cine / Series,https://movil.ejeserver.com/live/visiondorada.m3u8,vod-no-autorizado
@@ -679,7 +682,7 @@ Discovery Home & Health HD,Documentales y Cultura,http://181.78.8.199:8000/play/
 Discovery Home & Health SD [Opc.2],Documentales y Cultura,http://179.60.224.196:8000/play/a0ey/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Discovery Home & Health SD [Opc.3],Documentales y Cultura,http://205.235.6.29:8000/play/a0y6/index.m3u8?hls,no-https;ip-directa;tv-pago/adulto
 Discovery Science SD,Documentales y Cultura,http://200.59.191.177:8000/play/a0qk/index.m3u8?hls,no-https;ip-directa;tv-pago/adulto
-Discovery Science SD [Opc.2],Documentales y Cultura,http://157.100.9.51:8000/play/a1r0,no-https;ip-directa;tv-pago/adulto
+Discovery Science SD [Opc.2],Documentales y Cultura,http://45.130.161.15:8000/play/a00f/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Discovery Science SD [Opc.3],Documentales y Cultura,http://186.148.182.83:8000/play/a07i/index.m3u8,no-https;ip-directa;tv-pago/adulto
 E! Entertainment HD,Documentales y Cultura,http://181.119.177.253:8000/play/a0dd/index.m3u8,no-https;ip-directa
 E! Entertainment SD [Opc.2],Documentales y Cultura,http://45.228.234.62:8000/play/a051/index.m3u8,no-https;ip-directa
@@ -713,14 +716,14 @@ Disney Jr. Latin America South,Infantiles,http://tr.live.clarovtrcdn.vtrplay.com
 Semillitas TV,Infantiles,http://190.61.101.11:7050/play/a08f/index.m3u8?hls,no-https;ip-directa
 Plim Plim TV,Infantiles,http://205.235.6.29:8000/play/a0xo/index.m3u8?hls,no-https;ip-directa
 Canal infantil,Infantiles,http://181.225.190.242:8000/play/a00j,no-https;ip-directa
-BabyFirst SD,Infantiles,http://45.5.118.152:8000/play/a0dx/index.m3u8,no-https;ip-directa
+BabyFirst SD,Infantiles,http://181.78.61.202:8000/play/a02j,no-https;ip-directa
 BabyFirst SD [Opc.2],Infantiles,http://181.119.177.253:8000/play/a06c/index.m3u8,no-https;ip-directa
 BabyFirst SD [Opc.3],Infantiles,http://186.33.0.57:8000/play/a02s/index.m3u8,no-https;ip-directa
 Baby TV,Infantiles,http://181.224.255.210:8001/play/a0pz/index.m3u8?hls,no-https;ip-directa
 Baby TV(Opc.2),Infantiles,http://205.235.6.29:8000/play/a0yj/index.m3u8?hls,no-https;ip-directa
 Cartoonito SD (Opc.1),Infantiles,http://181.119.177.253:8000/play/a01e/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Cartoonito HD (Opc.2),Infantiles,http://190.61.101.11:7050/play/a08d/index.m3u8?hls,no-https;ip-directa;tv-pago/adulto
-Cartoonito HD (Opc.3),Infantiles,http://190.108.83.69:8000/play/a0aa/index.m3u8,no-https;ip-directa;tv-pago/adulto
+Cartoonito HD (Opc.3),Infantiles,http://177.53.153.21:8000/play/a15n/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Disney Jr SD (Opc.1),Infantiles,http://181.224.255.210:8001/play/a0ny/index.m3u8?hls,no-https;ip-directa;tv-pago/adulto
 Disney Jr SD (Opc.2),Infantiles,http://205.235.6.29:8000/play/a0zj/index.m3u8?hls,no-https;ip-directa;tv-pago/adulto
 Disney Jr HD (Opc.3),Infantiles,http://181.225.190.242:8000/play/a01f,no-https;ip-directa;tv-pago/adulto
@@ -752,7 +755,7 @@ Retro Cartoons,Infantiles,https://stmv3.voxtvhd.com.br/xtremaretrocartoons/xtrem
 Cartoons,Infantiles,https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8,tv-pago/adulto
 FMH Kids,Infantiles,http://38.3.176.165:15002/play/a03b/index.m3u8,no-https;ip-directa
 FMH Kids [Opc.2],Infantiles,http://181.78.21.171:8000/play/a09a/index.m3u8,no-https;ip-directa
-FMH Kids [Opc.3],Infantiles,http://45.181.120.147:9800/play/081/index.m3u8,no-https;ip-directa
+FMH Kids [Opc.3],Infantiles,http://181.225.96.98:8000/play/a01w/index.m3u8,no-https;ip-directa
 MusicTop,Música,http://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8,no-https
 Tierramia TV,Música,http://stream-gtlc.telecentro.net.ar/hls/tierramiahls/main.m3u8,no-https
 Telehit Musica,Música,http://181.143.237.211:85/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0,no-https;ip-directa
@@ -775,6 +778,7 @@ Sky Sports LaLiga [Opc.5],Sky Sports,http://181.119.215.61:8000/play/a07q/index.
 Sky Sports LaLiga [Opc.6],Sky Sports,http://186.33.1.71:8000/play/a03u/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Sky Sports LaLiga [Opc.7],Sky Sports,http://186.148.184.22:8000/play/a0i6/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Sky Sports F1,Sky Sports,http://157.100.9.51:8000/play/a25q,no-https;ip-directa;tv-pago/adulto
+Sky Sports F1 [Opc.2],Sky Sports,http://160.191.181.237:8000/play/skyf1/index.m3u8,no-https;ip-directa;tv-pago/adulto
 FOX,FOX,http://186.33.0.57:8000/play/a048/index.m3u8,no-https;ip-directa
 FOX [Opc.2],FOX,http://45.228.234.62:8000/play/a05i/index.m3u8,no-https;ip-directa
 FOX [Opc.3],FOX,http://168.228.44.241:9997/play/a054/index.m3u8,no-https;ip-directa
@@ -835,8 +839,7 @@ TNT Sports Premium,Deportes,http://205.235.6.29:8000/play/a104/index.m3u8?hls,no
 TNT Sports Premium[Opc.2],Deportes,http://200.59.191.177:8000/play/a0o9/index.m3u8?hls,no-https;ip-directa;tv-pago/adulto
 TNT Sports Premium[Opc.3],Deportes,http://190.108.83.69:8000/play/a03i/index.m3u8,no-https;ip-directa;tv-pago/adulto
 DAZN F1,Deportes,http://185.207.34.172:8000/play/a00k,no-https;ip-directa;tv-pago/adulto
-DAZN F1 [Opc.2],Deportes,http://179.0.104.255:8010/play/a04z/index.m3u8,no-https;ip-directa;tv-pago/adulto
-DAZN F1 [Opc.3],Deportes,http://166.1.69.254:8000/play/a0p3/index.m3u8,no-https;ip-directa;tv-pago/adulto
+DAZN F1 [Opc.2],Deportes,http://166.1.69.254:8000/play/a0p3/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Ovacion TV (Perú) [Not 24/7],Deportes,http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8,no-https
 DSports [Opc. 1],DSports,http://38.252.208.34:40000/play/a0at/index.m3u8,no-https;ip-directa;tv-pago/adulto
 DSports [Opc. 2],DSports,http://190.117.20.37:8000/play/a08d/index.m3u,no-https;ip-directa;tv-pago/adulto
@@ -858,10 +861,10 @@ FOX Sports 2 [Opc.2],FOX Sports,http://177.53.153.207:8000/play/a006/index.m3u8,
 FOX Sports 3,FOX Sports,http://181.115.239.66:8000/play/a012/index.m3u8,no-https;ip-directa;tv-pago/adulto
 FOX Sports 3 [Opc.2],FOX Sports,http://186.33.57.100:8000/play/a1ew/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Win Sports HD,Win Sports,http://181.225.190.242:8000/play/a03r,no-https;ip-directa;tv-pago/adulto
-Win Sports SD [Opc.2],Win Sports,http://190.217.66.92:8000/play/a0fh/index.m3u8u?hls,no-https;ip-directa;tv-pago/adulto
-Win Sports HD [Opc.3],Win Sports,http://181.79.87.130:8000/play/a0ez/index.m3u8,no-https;ip-directa;tv-pago/adulto
+Win Sports SD [Opc.2],Win Sports,http://190.60.60.114:8000/play/a00p/index.m3u8,no-https;ip-directa;tv-pago/adulto
+Win Sports HD [Opc.3],Win Sports,http://181.78.4.253:11003/play/a0av/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Win+ HD,Win Sports,http://186.148.184.22:8000/play/a0ih/index.m3u8,no-https;ip-directa
-Win+ HD [Opc.2],Win Sports,http://190.217.66.92:8000/play/a0qs/index.m3u8?hls,no-https;ip-directa
+Win+ HD [Opc.2],Win Sports,http://181.205.205.170:8001/play/a0xf/index.m3u8,no-https;ip-directa
 Win+ HD [Opc.3],Win Sports,http://181.78.21.38:8000/play/a07r/index.m3u8,no-https;ip-directa
 Movistar Deportes,Movistar Deportes,http://190.108.83.69:8000/play/a07o/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Movistar Deportes[Opc.2],Movistar Deportes,http://157.100.9.51:8000/play/a22s,no-https;ip-directa;tv-pago/adulto

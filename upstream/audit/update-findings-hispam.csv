@@ -246,6 +246,7 @@ Fox Sports HD,Sports,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/
 FuegoTV (1080p),News,http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/fuegotv.stream/playlist.m3u8,no-https
 FUTV (1080p),Sports,http://45.228.234.9:8000/play/a06o/index.m3u8,no-https;ip-directa
 FX Latin America (1080p),Entertainment,http://15.204.246.24:8080/FXHD/index.m3u8,no-https;ip-directa
+Galicia TV America (480p),General;Public,http://200.59.191.177:8000/play/a0p7/index.m3u8,no-https;ip-directa
 Gamavision (1080p),General,http://181.78.211.244:8000/play/a0a2/index.m3u8,no-https;ip-directa
 GAMTV.cr (720p),General,https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8,tv-pago/adulto
 Gigavision (1080p),Undefined,http://158.172.155.130:8000/play/a0e7/index.m3u8,no-https;ip-directa
@@ -293,7 +294,6 @@ KBS World (576p),General,http://31.148.48.15/KBS_World/index.m3u8,no-https;ip-di
 Kenan & Kel,Series,https://jmp2.uk/plu-5fcea93ffcf94500071c4b2f.m3u8,vod-no-autorizado
 L1 (1080p),Sports,http://45.4.1.201:8000/play/a1ai/index.m3u8,no-https;ip-directa
 L1 Max (1080p),Sports,http://190.93.224.42/LIGA-1-MAX/index.m3u8,no-https;ip-directa
-La Kalle (1080p),Music,http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8,no-https;ip-directa
 La Red (1080p),General,http://186.33.57.100:8000/play/a2sz/index.m3u8,no-https;ip-directa
 La Tele (1080p),Entertainment,http://190.93.224.42/LA-TELE/index.m3u8,no-https;ip-directa
 La Tele Tuya (576p),Entertainment,http://181.78.8.199:8000/play/a0fs/index.m3u8,no-https;ip-directa
@@ -419,7 +419,6 @@ Primired (1080p) [Not 24/7],Entertainment;Movies;Series,https://cdn.40mediagroup
 Productiva TV (1080p),Outdoor,http://190.128.214.97:64333/play/a04i/index.m3u8,no-https;ip-directa
 Quiero Musica en mi Idioma (1080p),Music,http://158.172.155.130:8000/play/a00a/index.m3u8,no-https;ip-directa
 Quince UCR (720p) [Not 24/7],Undefined,http://163.178.170.127:1935/quinceucr/quinceucr/playlist.m3u8,no-https;ip-directa
-Radio Fantastica 98.9 FM (1080p),Music,http://190.107.232.9:8082/livestream/stream.m3u8,no-https;ip-directa
 Radio Universal (720p),General,https://videostream.chileservidores.com:8081/universal/index.m3u8,tv-pago/adulto
 Radiocanal (1080p),General,http://204.199.3.2/.m3u8,no-https;ip-directa
 Radiola TV (1080p),Music,http://158.172.217.18:8000/play/a01k/index.m3u8,no-https;ip-directa
