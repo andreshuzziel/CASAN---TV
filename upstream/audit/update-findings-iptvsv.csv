@@ -72,7 +72,6 @@ Las Estrellas HD (Nacional)[V2],México,http://181.224.255.210:8001/play/a0se/in
 Las Estrellas HD (Nacional)[V2](Opc.2),México,http://205.235.6.29:8000/play/a0z0/index.m3u8?hls,no-https;ip-directa
 Las Estrellas HD (Nacional)[V2](Opc.3),México,http://200.59.191.177:8000/play/a0pc/index.m3u8?hls,no-https;ip-directa
 Las Estrellas SD (Nacional)[V2](Opc.4),México,http://186.148.196.100:8000/play/a01g,no-https;ip-directa
-Las Estrellas HD (Nacional)[V3],México,http://45.167.2.101:8000/play/a0pk/index.m3u8,no-https;ip-directa
 Canal 5 HD (Nacional),México,http://190.61.101.11:7050/play/a098/index.m3u8?hls,no-https;ip-directa
 Canal 5 HD (Nacional)[Opc. 2],México,http://45.5.118.152:8000/play/a03i/index.m3u8,no-https;ip-directa
 Canal 5 HD (Nacional)[Opc. 3],México,http://168.228.44.241:9997/play/a00z/index.m3u8,no-https;ip-directa
@@ -123,10 +122,8 @@ TC Television SD [Opc.3],Ecuador,http://177.234.218.66:8084/play/a089/index.m3u8
 Oromar TV SD  (Manabí)[Opc.2],Ecuador,http://205.235.6.29:8000/play/a0z6/index.m3u8?hls,no-https;ip-directa
 Oromar TV SD  (Manabí)[Opc.3],Ecuador,http://200.59.191.177:8000/play/a0ls/index.m3u8?hls,no-https;ip-directa
 Oromar TV SD  (Manabí)[Opc.4],Ecuador,http://181.224.255.210:8001/play/a0r4/index.m3u8?hls,no-https;ip-directa
-VitoTVO HD (Guayas) [Geo-Blocked],Ecuador,http://iptv.vitotvo.video.makrodigital.com:8081/vitotvo/iptv/playlist.m3u8,no-https
-VitoTVO HD (Guayas) [Opc.2],Ecuador,http://181.119.97.124:8000/play/vitotv/index.m3u8,no-https;ip-directa
-KCHTV HD (Guayas) [Geo-Blocked],Ecuador,http://iptv.kchtv.video.makrodigital.com:8081/kchtv/iptv/playlist.m3u8,no-https
-KCHTV SD (Guayas) [Opc.2],Ecuador,http://181.119.97.124:8000/play/KchTv/index.m3u8,no-https;ip-directa
+VitoTVO HD (Guayas),Ecuador,http://181.119.97.124:8000/play/vitotv/index.m3u8,no-https;ip-directa
+KCHTV SD (Guayas),Ecuador,http://181.119.97.124:8000/play/KchTv/index.m3u8,no-https;ip-directa
 Telepremier Plus HD (Guayas),Ecuador,http://181.119.97.124:8000/play/telepremier/index.m3u8,no-https;ip-directa
 Zaracay TV HD [No 24/7] (Santo Domingo),Ecuador,http://181.119.97.124:8000/play/zaracaytv/index.m3u8,no-https;ip-directa
 Latina HD (Nacional)[Opc.2],Perú,http://181.224.255.210:8001/play/a0pk/index.m3u8?hls,no-https;ip-directa
@@ -182,6 +179,7 @@ SNT Paraguay HD [Opc.2],Paraguay,http://45.184.109.10/live/69393EAE6ADBC65A68F94
 GEN Paraguay HD,Paraguay,http://45.170.130.224:8000/play/a04j/index.m3u8,no-https;ip-directa
 Paraguay TV SD [Opc.2],Paraguay,http://45.170.130.224:8000/play/a02r/index.m3u8,no-https;ip-directa
 C9N HD [Opc.2],Paraguay,http://181.79.87.130:8000/play/a0c1/index.m3u8,no-https;ip-directa
+CDN SD,República Dominicana,http://187.245.231.226:8000/play/a0ss/index.m3u8,no-https;ip-directa
 RTVD 4 HD [Opc.2],República Dominicana,http://45.5.117.57:8200/play/a03o/index.m3u8,no-https;ip-directa
 Telesistema 11 SD [Opc.2],República Dominicana,http://181.78.61.202:8000/play/a03n,no-https;ip-directa
 Telesistema 11 SD [Opc.3],República Dominicana,http://187.245.231.227:8000/play/a0ro/index.m3u8,no-https;ip-directa
@@ -263,9 +261,9 @@ Bjgtjme Películas Gratis,Cine / Películas,https://76af1d7e277b46a58a41c188c3ea
 Creo Latino,Cine / Películas,https://live-evg5.tv360.bitel.com.pe/bitel/CreoLatinoSRT/playlist.m3u8,vod-no-autorizado
 Cine Estrella,Cine / Películas,https://amg00567-estrellamedia-cineestrella-lgus-urymg.amagi.tv/playlist/amg00567-estrellamedia-cineestrella-lgus/playlist.m3u8,vod-no-autorizado
 Latino Classic TV,Cine / Películas,https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8,vod-no-autorizado
-Cine en Español,Cine / Películas,https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e46f27a915f9b5184e9a.m3u8?X-Plex-Token=aodMBFfiWQ9a_wrQtBsJ,vod-no-autorizado
+Cine en Español,Cine / Películas,https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e46f27a915f9b5184e9a.m3u8?X-Plex-Token=bzXsyCYJ-nkBVKHm7df_,vod-no-autorizado
 Todo Cine,Cine / Películas,https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-644c446d7472b186783f359e.m3u8?x-plex-token=PAJPssNuqYz84qKe6xog,vod-no-autorizado
-Cine de Horror,Cine / Películas,https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e2f04a5e9b4cedc6d52b.m3u8?x-plex-token=aodMBFfiWQ9a_wrQtBsJ,vod-no-autorizado
+Cine de Horror,Cine / Películas,https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e2f04a5e9b4cedc6d52b.m3u8?x-plex-token=bzXsyCYJ-nkBVKHm7df_,vod-no-autorizado
 Cine de Terror Español,Cine / Películas,https://183.giatvcdn.com/giatvplayout7/giatv-211420/playlist.m3u8,vod-no-autorizado
 TerrorTV,Cine / Películas,https://183.giatvcdn.com/giatvplayout7/giatv-212244/playlist.m3u8,vod-no-autorizado
 Movie Terror,Cine / Películas,https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/playlist.m3u8,vod-no-autorizado
@@ -294,7 +292,7 @@ MAXTV Movies [No 24/7],Cine / Películas,https://tvstreaming.albpo.com/memfs/8d9
 MAXTV Retro [No 24/7],Cine / Películas,https://tvstreaming.albpo.com/memfs/b55226da-30ec-434a-9090-166df8a37d5b.m3u8,vod-no-autorizado
 Canal 69 TV [No 24/7],Cine / Películas,https://183.giatvcdn.com/ssh101/ssh101/canal69tv/playlist.m3u8,vod-no-autorizado
 Pantalla Clásica [No 24/7] (Ecuador),Cine / Películas,https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/playlist.m3u8,vod-no-autorizado
-Codigo TV [No 24/7](Rep. Dominicana),Cine / Películas,https://edge.essastream.com/codigotv/index.m3u8,vod-no-autorizado
+Codigo TV [No 24/7](Rep. Dominicana),Cine / Películas,https://edge.essastream.com/codigotv/playlist.m3u8,vod-no-autorizado
 PRITV [No 24/7],Cine / Películas,https://183.giatvcdn.com/ssh101/ssh101/tv1251master/playlist.m3u8,vod-no-autorizado
 NEO TV Digital [No 24/7],Cine / Películas,https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8,vod-no-autorizado
 Marca TV [No 24/7] (Cotopaxi),Cine / Películas,http://200.7.219.221:8088/live/livetv/index.m3u8,no-https;ip-directa;vod-no-autorizado
@@ -392,7 +390,7 @@ Space HD,Cine / Películas Premium,http://45.228.234.62:8000/play/a06x/index.m3u
 Space HD [Opc.2],Cine / Películas Premium,http://201.240.104.137:8000/play/space/index.m3u8,no-https;ip-directa;vod-no-autorizado
 Space HD [Opc.3],Cine / Películas Premium,http://45.130.161.15:8000/play/a04l/index.m3u8,no-https;ip-directa;vod-no-autorizado
 STAR Channel HD,Cine / Películas Premium,http://186.148.196.67:8800/play/a0gx,no-https;ip-directa;vod-no-autorizado
-STAR Channel HD [EN/LAT] [Opc.2],Cine / Películas Premium,http://190.119.112.28:8000/play/a06p/index.m3u8,no-https;ip-directa;vod-no-autorizado
+STAR Channel HD [EN/LAT] [Opc.2],Cine / Películas Premium,http://190.119.168.226:4000/play/a0e1/index.m3u8,no-https;ip-directa;vod-no-autorizado
 STAR Channel HD [Opc.3],Cine / Películas Premium,http://186.148.196.51:8000/play/a01x,no-https;ip-directa;vod-no-autorizado
 FX SD,Cine / Películas Premium,http://45.186.106.207:8000/play/a00y/index.m3u8,no-https;ip-directa;vod-no-autorizado
 FX HD [Opc.2],Cine / Películas Premium,http://181.224.255.210:8001/play/a0ge/index.m3u8?hls,no-https;ip-directa;vod-no-autorizado
@@ -531,7 +529,7 @@ MTV HD [Opc.3],Entretenimiento Premium,http://181.78.88.113:9800/play/a0gs/index
 TeleOnce (Puerto Rico),Entretenimiento / Cine / Series,https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8,vod-no-autorizado
 Cali TV (Cali - Colombia),Entretenimiento / Cine / Series,https://5ab772334c39c.streamlock.net/live-calitv/_definst_/calitv1/playlist.m3u8,vod-no-autorizado
 TVGE Internacional (Guinea Ecuatorial),Entretenimiento / Cine / Series,https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8,vod-no-autorizado
-Crom TV (Rep. Dominicana),Entretenimiento / Cine / Series,https://fox.hostlagarto.com:8081/cromtv/index.m3u8,vod-no-autorizado
+Crom TV (Rep. Dominicana),Entretenimiento / Cine / Series,https://fox.hostlagarto.com:8081/cromtv/playlist.m3u8,vod-no-autorizado
 Xtra TV [No 24/7](Rep. Dominicana),Entretenimiento / Cine / Series,https://edge.essastream.com/xtratv/index.m3u8,vod-no-autorizado
 Los Simpson Latino,Entretenimiento / Cine / Series,https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8,vod-no-autorizado
 El Chavo TV,Entretenimiento / Cine / Series,https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8,vod-no-autorizado
@@ -544,7 +542,7 @@ La Cascara TV (Youtube),Entretenimiento / Cine / Series,https://www.youtube.com/
 EPA TV,Entretenimiento / Cine / Series,https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8,vod-no-autorizado
 Apanines TV,Entretenimiento / Cine / Series,https://183.giatvcdn.com/ssh101/ssh101/apaninestv2025/playlist.m3u8,vod-no-autorizado
 Del Este TV HD,Entretenimiento / Cine / Series,https://183.giatvcdn.com/giatv/giatv-DELESTEENVIVO/DELESTEENVIVO/playlist.m3u8,vod-no-autorizado
-Boreal (Internacional),Entretenimiento / Cine / Series,https://edge.essastream.com/borealtelevision/tracks-v1a1/index.m3u8,vod-no-autorizado
+Boreal (Internacional),Entretenimiento / Cine / Series,https://edge.essastream.com/borealtelevision/playlist.m3u8,vod-no-autorizado
 Red TVE Ventanas (Ecuador - Los Ríos),Entretenimiento / Cine / Series,https://s2.tvdatta.com:3825/live/redtvelive.m3u8,vod-no-autorizado
 El Mago TV 2,Entretenimiento / Cine / Series,https://183.giatvcdn.com/ssh101/ssh101/elmagotv2/playlist.m3u8,vod-no-autorizado
 Retro TV,Entretenimiento / Cine / Series,https://stream.enlineatv.net/hls/retrotv/1_2/index.m3u8,vod-no-autorizado
@@ -570,13 +568,14 @@ Telemar (Ecuador - Esmeraldas),Entretenimiento / Cine / Series,https://cloudpro.
 RSelvaTV (Perú - Pucallpa - Ucayali),Entretenimiento / Cine / Series,https://live.obslivestream.com/selvatv/index.m3u8,vod-no-autorizado
 VNP (Lima),Entretenimiento / Cine / Series,https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8,vod-no-autorizado
 Quántica TV (Argentina - San Vicente - Buenos Aires),Entretenimiento / Cine / Series,https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8,vod-no-autorizado
-Miami TV DJ,Entretenimiento / Cine / Series,https://11c1368ec8294a8d8c7c079248909db4.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-dj/playlist.m3u8,vod-no-autorizado
-Miami TV Music,Entretenimiento / Cine / Series,https://c234d2ca4266488cabe6eef411767d3b.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-Music/playlist.m3u8,vod-no-autorizado
+Miami TV DJ,Entretenimiento / Cine / Series,https://webstream.miamitv.com/miamitvDJ/_definst_/miamitvDJ/playlist.m3u8,vod-no-autorizado
+Miami TV Music,Entretenimiento / Cine / Series,https://webstream.miamitv.com/miamitvmusic/_definst_/miamitvmusic/playlist.m3u8,vod-no-autorizado
+Miami TV Positive Jamz,Entretenimiento / Cine / Series,https://webstream.miamitv.com/positivejamz/_definst_/positivejamz/playlist.m3u8,vod-no-autorizado
 Energy TV DJ,Entretenimiento / Cine / Series,https://59ec5453559f0.streamlock.net/energytvDJ/smil:WEB/playlist.m3u8,vod-no-autorizado
 Energy TV Music,Entretenimiento / Cine / Series,https://59ec5453559f0.streamlock.net/energytvmusic/smil:WEB/playlist.m3u8,vod-no-autorizado
 Ciudades del Ocio TV (España),Entretenimiento / Cine / Series,https://cloudvideo.servers10.com:8081/8024/index.m3u8,vod-no-autorizado
 TEF (España),Entretenimiento / Cine / Series,https://tef.servertv.online:3268/live/teflive.m3u8,vod-no-autorizado
-Miami TV Latino,Entretenimiento / Cine / Series,https://77f7ee394fe8493493685681bfe14df3.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/VivaLive-Latino/playlist.m3u8,vod-no-autorizado
+Miami TV Latino,Entretenimiento / Cine / Series,https://webstream.miamitv.com/Latino/_definst_/Latino/playlist.m3u8,vod-no-autorizado
 Energy TV Latino,Entretenimiento / Cine / Series,https://59ec5453559f0.streamlock.net/energytvlatino/smil:WEB/playlist.m3u8,vod-no-autorizado
 Latino TV NY,Entretenimiento / Cine / Series,https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8,vod-no-autorizado
 Latinos TV (España),Entretenimiento / Cine / Series,https://video.latinostv.es/hls/live/tv.m3u8,vod-no-autorizado
