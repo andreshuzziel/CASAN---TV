@@ -181,6 +181,8 @@ Paraguay TV SD [Opc.2],Paraguay,http://45.170.130.224:8000/play/a02r/index.m3u8,
 C9N HD [Opc.2],Paraguay,http://181.79.87.130:8000/play/a0c1/index.m3u8,no-https;ip-directa
 CDN SD,República Dominicana,http://187.245.231.226:8000/play/a0ss/index.m3u8,no-https;ip-directa
 RTVD 4 HD [Opc.2],República Dominicana,http://45.5.117.57:8200/play/a03o/index.m3u8,no-https;ip-directa
+Tele Antillas SD [Opc.2],República Dominicana,http://191.97.9.124:8877/play/a04l/index.m3u8,no-https;ip-directa
+Tele Antillas SD [Opc.3],República Dominicana,http://200.59.191.177:8000/play/a0mi/index.m3u8?hls,no-https;ip-directa
 Telesistema 11 SD [Opc.2],República Dominicana,http://181.78.61.202:8000/play/a03n,no-https;ip-directa
 Telesistema 11 SD [Opc.3],República Dominicana,http://187.245.231.227:8000/play/a0ro/index.m3u8,no-https;ip-directa
 Venevisión,Venezuela,http://181.78.8.199:8000/play/a0if/index.m3u8,no-https;ip-directa
