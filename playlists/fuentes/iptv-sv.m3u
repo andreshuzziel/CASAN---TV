@@ -347,6 +347,8 @@ https://us.streaminghd.cl/suramtv/index.m3u8
 https://stream.vivetvcolombia.com/vivetv/index.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/w2t8CGT.png" group-title="Colombia",Blu Radio HD [No 24/7] (Nacional)
 https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
+#EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.ibb.co/27Pzdvw/cropped-TELESANGIL-LOGO-1.png" group-title="Colombia",Telesangil HD [No 24/7](San Gil - Santander)
+https://183.giatvcdn.com/ssh101/ssh101/telesangil/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="Ecuador",Ecuavisa (Nacional)
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa/.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="Ecuador",Ecuavisa Guayaquil [No 24/7] (Guayas)
@@ -637,6 +639,8 @@ https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
 https://www.twitch.tv/teleposadastv
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="Argentina",Tele Posadas [No 24/7] [Kick]
 https://kick.com/teleposadastv
+#EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/QIGSf4L.png" group-title="Argentina",Litus TV [No 24/7](Santa Fe)
+https://edge.enhdtv.com/litustv/index.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-id="SNT.py" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT Paraguay HD
 https://tv.mitvparaguay.com/hls?id=snt
 #EXTINF:-1 #EXTINF:-1 tvg-id="Telefuturo.py" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD [Geo-Blocked]
@@ -1005,6 +1009,10 @@ https://master.tucableip.com/redtvshop/index.m3u8
 https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://abyayala.tv.bo/wp-content/uploads/2026/10/LOGO-528px.gif" group-title="Bolivia",AbyaYala TV HD [No 24/7]
 https://seo.tv.bo/hls/AbyaYala.m3u8
+#EXTINF:-1 #EXTINF:-1 tvg-logo="https://micanal.ovh/profilePics/79-69e671c2d68f5.png" group-title="Bolivia",TVSXTV HD [No 24/7]
+https://micanal.ovh/livestreams/79.H2F2M0K99BWW.m3u8
+#EXTINF:-1 #EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209672.png?1791344674" group-title="Bolivia",SPC Canal 15
+https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="España",La 1 de TVE (Nacional)
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="España",La 1 de TVE (Nacional)[Opc.2]
@@ -1887,6 +1895,8 @@ https://unlimited1-us.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
 https://tvturf4.janus.cl/playlist/stream.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/SuVO9T7.png" group-title="Deportes",Monterrico TV (Perú) [Not 24/7]
 https://www.opencaster.com/resources/hls_stream/hipodromojcp2.m3u8
+#EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/7Xndgxk.png" group-title="Deportes",Ovacion TV (Perú) [Not 24/7]
+https://5949aa132c8fb.streamlock.net:1963/iptvovacion2/liveovacion2tv/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.ibb.co/RT2pzP0p/Sport-Max.png" group-title="Deportes",SportMax
 https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.ibb.co/LXdk00YN/Sport-Max2.png" group-title="Deportes",SportMax 2

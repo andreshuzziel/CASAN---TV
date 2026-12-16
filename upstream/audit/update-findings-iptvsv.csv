@@ -210,11 +210,11 @@ AnimeZone TV [No 24/7](América Latina),Anime,http://animezonetv.net/hls/stream.
 Anime XTV [No 24/7],Anime,http://animezonetv.net:81/live_hls/animetest/index.m3u8,no-https
 Anime XTV [Opc.2][No 24/7],Anime,http://146.19.49.197:81/live/animextv_hi/index.m3u8,no-https;ip-directa
 ETC TV (Chile),Anime,http://200.59.191.177:8000/play/a00w/index.m3u8?hls,no-https;ip-directa
-ETC TV (Chile)[Opc.2],Anime,http://45.4.3.177:9999/play/a0ge,no-https;ip-directa
-ETC TV (Chile)[Opc.3],Anime,http://190.60.59.67:8000/play/a0k5,no-https;ip-directa
-Bitme HD (México)[Opc.1],Anime,http://181.78.8.199:8000/play/a0ga/index.m3u8,no-https;ip-directa
-Bitme HD (México)[Opc.2],Anime,http://186.148.175.138:8000/play/a097,no-https;ip-directa
-Bitme HD (México)[Opc.3],Anime,http://181.225.190.242:8000/play/a00d,no-https;ip-directa
+ETC TV (Chile) [Opc.2],Anime,http://45.4.3.177:9999/play/a0ge,no-https;ip-directa
+ETC TV (Chile) [Opc.3],Anime,http://170.247.204.9:8000/play/a0gn/index.m3u8,no-https;ip-directa
+Bitme HD (México) [Opc.1],Anime,http://181.78.8.199:8000/play/a0ga/index.m3u8,no-https;ip-directa
+Bitme HD (México) [Opc.2],Anime,http://186.148.175.138:8000/play/a097,no-https;ip-directa
+Bitme HD (México) [Opc.3],Anime,http://181.225.190.242:8000/play/a00d,no-https;ip-directa
 Adult Swim SD (Opc.1),Anime,http://186.33.1.71:8000/play/a0g4/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Adult Swim SD (Opc.2),Anime,http://152.231.29.139:8000/play/a0ho/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Adult Swim SD (Opc.3),Anime,http://45.228.234.62:8000/play/a02i/index.m3u8,no-https;ip-directa;tv-pago/adulto
@@ -841,7 +841,6 @@ TNT Sports Premium[Opc.2],Deportes,http://200.59.191.177:8000/play/a0o9/index.m3
 TNT Sports Premium[Opc.3],Deportes,http://190.108.83.69:8000/play/a03i/index.m3u8,no-https;ip-directa;tv-pago/adulto
 DAZN F1,Deportes,http://185.207.34.172:8000/play/a00k,no-https;ip-directa;tv-pago/adulto
 DAZN F1 [Opc.2],Deportes,http://166.1.69.254:8000/play/a0p3/index.m3u8,no-https;ip-directa;tv-pago/adulto
-Ovacion TV (Perú) [Not 24/7],Deportes,http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8,no-https
 DSports [Opc. 1],DSports,http://38.252.208.34:40000/play/a0at/index.m3u8,no-https;ip-directa;tv-pago/adulto
 DSports [Opc. 2],DSports,http://190.117.20.37:8000/play/a08d/index.m3u,no-https;ip-directa;tv-pago/adulto
 DSports [Opc. 3],DSports,http://181.224.255.210:8001/play/a0s8/index.m3u8?hls,no-https;ip-directa;tv-pago/adulto
