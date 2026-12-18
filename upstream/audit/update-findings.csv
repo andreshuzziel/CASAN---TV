@@ -7,8 +7,8 @@ ChileVision (1080p),General,http://15.204.246.24:8080/CHVHD/index.m3u8,no-https;
 Cinecanal Pacific (1080p),Movies,http://138.121.15.230:9002/CINECANAL/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 Comedy Central Latin America (1080p),Comedy,http://190.93.224.42/COMEDY-CENTRAL/index.m3u8,no-https;ip-directa
 Discovery Kids Latin America Chile (1080p),Kids,http://38.224.231.176:8000/play/a01j/index.m3u8,no-https;ip-directa;tv-pago/adulto
-Disney Channel Latin America (1080p),Animation;Kids,http://15.204.246.24:8080/DisneyHD/index.m3u8,no-https;ip-directa;tv-pago/adulto
-Disney Channel Latin America Panregional HD (1080p),Animation;Kids,http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8,no-https;ip-directa;tv-pago/adulto
+Disney Channel Latin America (1080p),Animation;Kids,http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8,no-https;ip-directa;tv-pago/adulto
+Disney Channel Latin America Panregional HD (1080p),Animation;Kids,http://138.59.227.20:8000/play/a06w/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Disney Channel Latin America South,Animation;Kids,https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8,tv-pago/adulto
 Disney Jr. Latin America South (1080p),Animation;Kids,http://45.185.163.75:8000/play/a016/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Disney Jr. Latin America South HD (1080p),Animation;Kids,http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8,no-https;tv-pago/adulto
@@ -36,7 +36,7 @@ Telecanal (720p),News,http://45.232.210.1:8029/play/a00s/index.m3u8,no-https;ip-
 Telemundo Internacional (1080p),General,http://138.121.15.230:9002/TELEMUNDO/index.m3u8,no-https;ip-directa
 TLC Latin America (1080p),Lifestyle,http://38.134.250.110:8000/play/a00n/index.m3u8,no-https;ip-directa;tv-pago/adulto
 TNT Series Latin America (1080p),Series,http://168.196.127.137:6001/play/a095/index.m3u8,no-https;ip-directa;vod-no-autorizado
-TNT Sports (Chile) (480p),Sports,http://205.235.6.29:8000/play/a0xa/index.m3u8,no-https;ip-directa;tv-pago/adulto
+TNT Sports (480p),Sports,http://205.235.6.29:8000/play/a0xa/index.m3u8,no-https;ip-directa;tv-pago/adulto
 TNT Sports Premium HD,Sports,https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8,tv-pago/adulto
 Tooncast (1080p),Animation;Kids,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8,no-https;ip-directa
 TVN (Chile) (1080p),General,http://15.204.246.24:8080/TVNHD/index.m3u8,no-https;ip-directa
