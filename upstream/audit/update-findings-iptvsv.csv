@@ -160,9 +160,10 @@ La Red 2 HD (Nacional)[Opc.2],Chile,http://38.7.197.119:4000/play/a01b/index.m3u
 ChileVisión HD [Opc.3],Chile,http://181.78.79.131:8000/play/a0r0,no-https;ip-directa
 ChileVisión HD [Opc.4],Chile,http://205.235.6.29:8000/play/a10w/index.m3u8?hls,no-https;ip-directa
 ChileVisión SD (Nacional)[Opc.5],Chile,http://181.79.87.130:8000/play/a0cy/index.m3u8,no-https;ip-directa
-Canal 13 HD (Nacional)(Opc.2),Chile,http://201.240.104.137:8000/play/trece/index.m3u8,no-https;ip-directa
+Canal 13 HD (Nacional) (Opc.2),Chile,http://190.109.31.220:8000/play/a12e/index.m3u8,no-https;ip-directa
+Canal 13 HD (Nacional) (Opc.3),Chile,http://181.174.231.129:8000/play/a0lk,no-https;ip-directa
 TVN HD (Nacional)[Opc.2],Chile,http://190.119.112.28:8000/play/a05w/index.m3u8,no-https;ip-directa
-TVN HD (Nacional)[Opc.3],Chile,http://181.225.68.39:20600/play/a03f/index.m3u8,no-https;ip-directa
+TVN HD (Nacional)[Opc.3],Chile,http://181.79.89.25:8000/play/a031,no-https;ip-directa
 TVN HD (LOCAL),Chile,http://181.78.121.15:8000/play/a00k/index.m3u8,no-https;ip-directa
 Telefe Internacional SD (Argentina),Argentina,http://190.60.60.114:8000/play/a00r/index.m3u8,no-https;ip-directa
 Telefe Internacional SD (Argentina)[Opc.2],Argentina,http://181.232.188.21:8282/play/a022/index.m3u8,no-https;ip-directa
@@ -205,7 +206,6 @@ Antena 3[Opc.2],España,http://181.224.255.210:8001/play/a0rc/index.m3u8?hls,no-
 NORTEvisión,España,http://amaru.dyndns.org:8870/0.m3u8,no-https
 Alcarria TV[Opc.2],España,http://217.182.77.27/live/alcarriatv-livestream.m3u8,no-https;ip-directa
 Animash,Anime,http://181.78.121.15:8000/play/a00h/index.m3u8,no-https;ip-directa
-Anime TV (BR),Anime,http://190.108.93.156:1234/play/estr/index.m3u8,no-https;ip-directa
 Canal Locomotion - Primera señal [No 24/7],Anime,http://146.19.49.197:81/live/loco.m3u8,no-https;ip-directa
 AnimeZone TV [No 24/7](América Latina),Anime,http://animezonetv.net/hls/stream.m3u8,no-https
 Anime XTV [No 24/7],Anime,http://animezonetv.net:81/live_hls/animetest/index.m3u8,no-https
@@ -439,11 +439,12 @@ AVI Channel,Cine / Películas Premium,http://181.79.92.47:18000/play/a00g/index.
 CA1,Cine / Películas Premium,http://200.60.124.25:8000/play/a0kp/index.m3u8,no-https;ip-directa;vod-no-autorizado
 Bolliwood TV HD,Cine / Películas Premium,http://177.93.43.241:4567/play/bollywood,no-https;ip-directa;vod-no-autorizado
 OSN TV Movies Holliwood HD,Cine / Películas Premium,http://109.127.93.226:50107/play/a019,no-https;ip-directa;vod-no-autorizado
-Univision HD [Opc.1],Entretenimiento Premium,http://186.148.196.100:8000/play/a01p,no-https;ip-directa
+Univision HD,Entretenimiento Premium,http://186.148.196.100:8000/play/a01p,no-https;ip-directa
 Univision HD [Opc.2],Entretenimiento Premium,http://190.61.101.11:7050/play/a05k/index.m3u8?hls,no-https;ip-directa
 Univision HD [Opc.3],Entretenimiento Premium,http://190.60.48.150:8000/play/univision/index.m3u8,no-https;ip-directa
-Telemundo (Internacional) HD  [Opc.1],Entretenimiento Premium,http://181.119.177.253:8000/play/a0dh/index.m3u8,no-https;ip-directa
-Telemundo (Internacional) SD  [Opc.2],Entretenimiento Premium,http://181.224.255.210:8001/play/a0ot/index.m3u8?hls,no-https;ip-directa
+Unimas HD,Entretenimiento Premium,http://45.5.117.57:8200/play/a0i6/index.m3u8,no-https;ip-directa
+Telemundo (Internacional) HD,Entretenimiento Premium,http://181.119.177.253:8000/play/a0dh/index.m3u8,no-https;ip-directa
+Telemundo (Internacional) SD [Opc.2],Entretenimiento Premium,http://181.224.255.210:8001/play/a0ot/index.m3u8?hls,no-https;ip-directa
 Telemundo (Internacional) SD [Opc.3],Entretenimiento Premium,http://205.235.6.29:8000/play/a106/index.m3u8?hls,no-https;ip-directa
 Telemundo USA,Entretenimiento Premium,http://45.5.117.188:8000/play/a077/index.m3u8,no-https;ip-directa
 Telemundo USA [Opc.2],Entretenimiento Premium,http://45.5.117.187:8000/play/a077/index.m3u8,no-https;ip-directa
@@ -740,7 +741,7 @@ Cartoon Network HD (Opc.3),Infantiles,http://181.78.79.131:8000/play/a0tj,no-htt
 Cartoon Network HD (Opc.4),Infantiles,http://190.108.83.69:8000/play/a08g/index.m3u8,no-https;ip-directa;tv-pago/adulto
 Nickelodeon HD (Opc.1),Infantiles,http://181.66.249.246:8000/play/a0fh/index.m3u8,no-https;ip-directa
 Nickelodeon HD (Opc.2),Infantiles,http://190.60.60.114:8000/play/a036/index.m3u8,no-https;ip-directa
-Nickelodeon HD (Opc.3),Infantiles,http://201.240.104.137:8000/play/niki/index.m3u8,no-https;ip-directa
+Nickelodeon SD (Opc.3),Infantiles,http://38.236.104.254:51002/play/a004/index.m3u8,no-https;ip-directa
 Nick JR HD (Opc.1),Infantiles,http://138.99.179.64:8000/play/a03y/index.m3u8,no-https;ip-directa
 Nick JR SD (Opc.2),Infantiles,http://181.79.87.130:8000/play/a032/index.m3u8,no-https;ip-directa
 Nick JR SD (Opc.3),Infantiles,http://181.78.73.153:8000/play/a032/index.m3u8,no-https;ip-directa
