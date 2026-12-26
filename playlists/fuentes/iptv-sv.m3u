@@ -331,8 +331,6 @@ https://video.ejeserver.com/live/cncbuga.m3u8?r=760
 https://movil.ejeserver.com/live/elmundodelcampo.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/pyeBDpg.jpeg" group-title="Colombia",Canal TV3 HD  [No 24/7] (Valle del Cauca)
 https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8
-#EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/RuQDwTt.jpeg" group-title="Colombia",Canica TV SD [No 24.7](Cundinamarca)
-https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/u5804Au.jpg" group-title="Colombia",Ondambiental TV SD (Bogotá)
 https://stmv3.voxtvhd.com.br/ondastereotv/ondastereotv/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/2N9LCES.png" group-title="Colombia",Suram TV HD (Antioquia)
@@ -546,7 +544,7 @@ https://andromeda2.cd-latam.com:1936/Monitoreo_ClickTV/clicktv.stream/playlist.m
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/nO4cV3E.png" group-title="Chile",Pucón TV HD [No 24/7](Pucón - Araucanía)
 https://redirector.dps.live/hls/pucontv/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/eu8hDDc.png" group-title="Chile",Décima TV Chiloé HD (Ancud - Los Lagos)
-https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
+https://redirector.dps.live/hls/decimatv/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOwLCwT.png" group-title="Chile",TV Quellón HD (Quellón - Los Lagos)
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/LvzLg33.png" group-title="Chile",UTalca TV HD (Campus TV - Talca / Maule)
