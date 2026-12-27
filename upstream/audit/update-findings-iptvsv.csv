@@ -366,7 +366,7 @@ Cinecanal HD,Cine / Películas Premium,http://186.148.196.100:8000/play/a02o,no-
 Cinecanal HD [Opc.2],Cine / Películas Premium,http://181.78.21.38:8000/play/a09o/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 Cinecanal HD [Opc.3],Cine / Películas Premium,http://190.108.83.69:8000/play/a048/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 Cinemax SD,Cine / Películas Premium,http://200.59.191.177:8000/play/a0pk/index.m3u8?hls,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
-Cinemax SD [Opc.2],Cine / Películas Premium,http://181.119.64.254:45000/play/a022/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
+Cinemax SD [Opc.2],Cine / Películas Premium,http://190.61.43.120:45000/play/a07b/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 Cinemax SD [Opc.3],Cine / Películas Premium,http://190.108.83.69:8000/play/a06s/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
 Cine Familiar HD,Cine / Películas Premium,http://209.45.68.178:2220/play/a03w/index.m3u8,no-https;ip-directa;vod-no-autorizado
 Cine Familiar HD (Opc.2),Cine / Películas Premium,http://45.226.205.243:48000/play/a0e7/index.m3u8,no-https;ip-directa;vod-no-autorizado
@@ -425,11 +425,11 @@ TCM SD [Opc.3],Cine / Películas Premium,http://38.236.104.102:51002/play/a0fi/i
 A3Cine HD,Cine / Películas Premium,http://45.166.93.156:9999/play/a00h/index.m3u8,no-https;ip-directa;vod-no-autorizado
 A3Cine SD [Opc.2],Cine / Películas Premium,http://45.5.117.57:8200/play/a0hq/index.m3u8,no-https;ip-directa;vod-no-autorizado
 A3Cine SD [Opc.3],Cine / Películas Premium,http://45.166.93.156:9999/play/a0ju/index.m3u8,no-https;ip-directa;vod-no-autorizado
-FMH FarWest,Cine / Películas Premium,http://201.186.41.99:8001/play/a06l/index.m3u8,no-https;ip-directa;vod-no-autorizado
+FMH FarWest,Cine / Películas Premium,http://147.75.122.125:8000/play/a033/index.m3u8,no-https;ip-directa;vod-no-autorizado
 FMH reWIND,Cine / Películas Premium,http://181.79.92.47:18000/play/a01n/index.m3u8,no-https;ip-directa;vod-no-autorizado
 FMH reWIND [Opc.2],Cine / Películas Premium,http://190.60.39.218:8000/play/a01z/index.m3u8,no-https;ip-directa;vod-no-autorizado
 FMH reWIND [Opc.3],Cine / Películas Premium,http://190.60.39.219:8000/play/a01z/index.m3u8,no-https;ip-directa;vod-no-autorizado
-FMH FlashBack,Cine / Películas Premium,http://201.186.41.99:8001/play/a06m/index.m3u8,no-https;ip-directa;vod-no-autorizado
+FMH FlashBack,Cine / Películas Premium,http://86.87.15.10:8006/play/a032/index.m3u8,no-https;ip-directa;vod-no-autorizado
 FMH Movies,Cine / Películas Premium,http://45.186.254.75:8000/play/a07j/index.m3u8,no-https;ip-directa;vod-no-autorizado
 FMH Movies [Opc.2],Cine / Películas Premium,http://201.186.41.99:8001/play/a06e/index.m3u8,no-https;ip-directa;vod-no-autorizado
 FMH Movies [Opc.3],Cine / Películas Premium,http://38.210.105.10:8000/play/a07s/index.m3u8,no-https;ip-directa;vod-no-autorizado
@@ -443,8 +443,8 @@ Max Comedy,Cine / Películas Premium,http://179.63.6.216:8000/play/a00p,no-https
 Comedy Channel,Cine / Películas Premium,http://45.70.201.81:8000/play/a011/index.m3u8,no-https;ip-directa;vod-no-autorizado
 AVI Channel,Cine / Películas Premium,http://181.79.92.47:18000/play/a00g/index.m3u8,no-https;ip-directa;vod-no-autorizado
 CA1,Cine / Películas Premium,http://200.60.124.25:8000/play/a0kp/index.m3u8,no-https;ip-directa;vod-no-autorizado
-Bolliwood TV HD,Cine / Películas Premium,http://177.93.43.241:4567/play/bollywood,no-https;ip-directa;vod-no-autorizado
-OSN TV Movies Holliwood HD,Cine / Películas Premium,http://109.127.93.226:50107/play/a019,no-https;ip-directa;vod-no-autorizado
+OSN TV Movies Hollywood HD,Cine / Películas Premium,http://109.127.93.226:50107/play/a019,no-https;ip-directa;vod-no-autorizado
+Hollywood TV HD PT,Cine / Películas Premium,http://144.64.90.239:8003/play/a00q/index.m3u8,no-https;ip-directa;vod-no-autorizado
 Univision HD,Entretenimiento Premium,http://186.148.196.100:8000/play/a01p,no-https;ip-directa
 Univision HD [Opc.2],Entretenimiento Premium,http://200.60.124.25:8000/play/a0ro/index.m3u8,no-https;ip-directa
 Univision HD [Opc.3],Entretenimiento Premium,http://190.60.48.150:8000/play/univision/index.m3u8,no-https;ip-directa
