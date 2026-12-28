@@ -243,6 +243,12 @@ Bloomberg US [US],news,https://www.bloomberg.com/media-manifest/streams/phoenix-
 International House of Prayer [US],music,https://storage.sardius.media/archives/-K6FGrVYzVr92SDZiDnc/events/site_68FBe1c2dE/playlist.m3u8,fuera-de-region
 LiveNOW from FOX [US],news,https://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8,fuera-de-region
 Naciones Unidas [US],general,https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8,fuera-de-region
+Botflix TV (AI) [US],entertainment,https://hls.botflix.tv/tv/index.m3u8,fuera-de-region
+Botflix Radioo (AI) [US],music,https://hls.botflix.tv/radioo/index.m3u8,fuera-de-region
+VH010 - Robot Music Television (AI) [US],music,https://hls.botflix.tv/vh010/index.m3u8,fuera-de-region
+Pleasant Programming - The Robot Meditation Channel (AI) [US],relax,https://hls.botflix.tv/pleasant-programming/index.m3u8,fuera-de-region
+Botflix Kids (AI) [US],kids,https://hls.botflix.tv/kids/index.m3u8,fuera-de-region
+Botflix News Network (AI) [US],news,https://hls.botflix.tv/bnn/index.m3u8,fuera-de-region
 BTA TV [VE],general,https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8,fuera-de-region
 Canal 21 Táchira [VE],general,https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8,fuera-de-region
 teleSURtv [VE],news,https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8,fuera-de-region
