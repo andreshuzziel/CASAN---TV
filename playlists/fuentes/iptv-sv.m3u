@@ -351,6 +351,8 @@ https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/j5Vvxd5.png" group-title="Ecuador",Oromar+ TV  (Manabí)
 https://stream.oromar.tv/hls/camriva/index.m3u8
+#EXTINF:-1 #EXTINF:-1 tvg-logo="https://cdn.teleon.tv/logo/vos-y-tv-ec.png" group-title="Ecuador",Vos y TV
+https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/whIRrjo.png" group-title="Ecuador",Telerama SD  [No 24/7] (Azuay / Nacional)
 https://play.once.net.ec/telerama/live.tv/538.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/mZkW342.png" group-title="Ecuador",Manavisión SD  (Manabí)
@@ -561,6 +563,8 @@ https://www.dailymotion.com/video/xaekt76
 https://canal11saltatv.unpocodeawita.workers.dev/
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe Salta HD [Kick] [No 24/7] (Argentina)
 https://kick.com/eloncetv
+#EXTINF:-1 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Argentina",Telefe [YouTube] (Argentina)
+https://www.youtube.com/watch?v=I_QlnFiy6RY
 #EXTINF:-1 #EXTINF:-1 tvg-id="AmericaTV.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png" group-title="Argentina",America TV [YouTube]
 https://www.youtube.com/watch?v=zcWXboTnous
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/YqTNXDf.png" group-title="Argentina",Canal 2 Misiones (Misiones)
@@ -1409,6 +1413,8 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_720.m3u8
 https://rtvelivestream.rtve.es/rtvesec/int/star_main_dvr.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-id="BBCSeries.es" tvg-logo="https://i.imgur.com/HctHhLL.png" group-title="Entretenimiento Premium",BBC Series (España)
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 #EXTINF:-1 tvg-logo="https://carjocosa.space/studio/logo.png" group-title="Entretenimiento Premium",Estudio + TV HD
+https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Telemundo Noticias",Telemundo Noticias Texas [Opc.1]
 https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/c645024e-07d4-4cb0-8dae-4e7111774f4f/3.m3u8
 #EXTINF:-1 #EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Telemundo Noticias",Telemundo Noticias Texas [Opc.2]
