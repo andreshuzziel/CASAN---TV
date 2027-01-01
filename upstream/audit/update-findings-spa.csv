@@ -222,6 +222,7 @@ ESPN 3 Latin America Argentina,Sports,https://bantel-cdn1.iptvperu.tv:1936/btnsc
 ESPN 4 Latin America (1080p),Sports,http://38.250.174.39:8199/play/a03i/index.m3u8,no-https;ip-directa;tv-pago/adulto
 ESPN 5 Latin America (720p),Sports,https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8,tv-pago/adulto
 ESPN 6 Latin America (1080p),Sports,http://38.250.174.39:8199/play/a01a/index.m3u8,no-https;ip-directa;tv-pago/adulto
+ESPN 7 Latin America (1080p),Sports,http://190.60.32.178:8178/play/a0hs/index.m3u8,no-https;ip-directa;tv-pago/adulto
 ESPN Deportes (1080p),Sports,http://168.228.194.242:48002/play/a0of/index.m3u8,no-https;ip-directa;tv-pago/adulto
 ESPN Latin America Argentina,Sports,https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8,tv-pago/adulto
 ESPN Latin America Colombia (1080p),Sports,http://181.78.211.244:8005/play/a08q/index.m3u8,no-https;ip-directa;tv-pago/adulto
@@ -264,6 +265,7 @@ Golf Channel Latin America (1080p),Sports,http://15.204.246.24:8080/GolfChannelH
 Guatevision (1080p),News,http://200.115.120.1:8000/play/ca066/index.m3u8,no-https;ip-directa
 HBO 2 Latin America (720p),Movies;Series,https://streaming.onnethn.com/HBO2/playlist.m3u8,tv-pago/adulto;vod-no-autorizado
 HBO 2 Latin America HD (1080p),Movies;Series,http://45.171.64.30:6060/play/a00i/index.m3u8,no-https;ip-directa;tv-pago/adulto;vod-no-autorizado
+HBO (United States) (720p),Movies;Series,http://tvsen7.aynascope.net/hbo/index.m3u8,no-https;tv-pago/adulto;vod-no-autorizado
 HBO Family Latin America (1080p),Family,http://45.171.64.30:6060/play/a00k/index.m3u8,no-https;ip-directa;tv-pago/adulto
 HBO Latin America SD (1080p),Movies,https://streaming.onnethn.com/HBO/playlist.m3u8,tv-pago/adulto;vod-no-autorizado
 HBO Mundi Latin America,Movies,https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8,tv-pago/adulto;vod-no-autorizado
@@ -388,7 +390,7 @@ Panico (576p),Undefined,http://181.78.8.199:8000/play/a0bt/index.m3u8,no-https;i
 Paravision,General,http://45.170.130.224:8000/play/a032/index.m3u8?hls,no-https;ip-directa
 Pasiones Latin America (1080p),Entertainment,http://15.204.246.24:8080/PasionesHD/index.m3u8,no-https;ip-directa
 PAT (576p),General,http://186.33.57.100:8000/play/a1vm/index.m3u8,no-https;ip-directa
-PBO (1080p),News,http://190.93.224.42/PBO/index.m3u8,no-https;ip-directa
+PBO (Peru) (1080p),News,http://190.93.224.42/PBO/index.m3u8,no-https;ip-directa
 Persiana Latino,Movies,https://latinohls.persiana.live/hls/stream.m3u8,vod-no-autorizado
 Plim Plim (1080p),Animation;Kids,http://38.250.174.39:8199/play/a03l/index.m3u8,no-https;ip-directa
 Pluto TV A La Mexicana,Movies,https://jmp2.uk/plu-5dfcde52d28b09000a42d7a2.m3u8,vod-no-autorizado
@@ -462,6 +464,7 @@ RPP TV (1080p),News,http://38.250.174.39:8199/play/a03y/index.m3u8,no-https;ip-d
 RTP (Bolivia) (1080p),General,http://186.33.57.100:8000/play/a2sn/index.m3u8,no-https;ip-directa
 RTS (1080p),General,http://186.33.57.100:8000/play/a19l/index.m3u8,no-https;ip-directa
 RTU (1080p),News,http://186.33.57.100:8000/play/a22c/index.m3u8,no-https;ip-directa
+RTVE Somos Cine (1080p) [Geo-blocked],Movies,https://amg02282-rtve-amg02282c5-samsung-es-5842.playouts.now.amagi.tv/playlist/amg02282-rtve-playsomoscine-samsunges/playlist.m3u8,vod-no-autorizado
 Rumba TV (1080p),Music,http://38.134.250.110:8000/play/a01p/index.m3u8,no-https;ip-directa
 Rumbo Minero TV (1080p),General,http://38.87.224.19:2220/play/a049/index.m3u8,no-https;ip-directa
 Runtime Espanol (720p),Movies,https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8,vod-no-autorizado
@@ -545,7 +548,6 @@ TL+ Santa Ana (1080p) [Not 24/7],Animation;Entertainment;Family;General;Series,h
 TLC Latin America (1080p),Lifestyle,http://38.134.250.110:8000/play/a00n/index.m3u8,no-https;ip-directa;tv-pago/adulto
 TLC Latin America Mexico (720p),Lifestyle,https://streaming.onnethn.com/TLC/playlist.m3u8,tv-pago/adulto
 Tlnovelas Latin America (1080p),Series,http://138.121.15.230:9002/TELENOVELAS/index.m3u8,no-https;ip-directa;vod-no-autorizado
-TNT (United States) (720p) [Geo-blocked],General,http://212.5.144.156/tnt/index.m3u8,no-https;ip-directa
 TNT Latin America Colombia (1080p),Entertainment,http://181.78.211.244:8005/play/a09g/index.m3u8,no-https;ip-directa
 TNT Latin America Pacific (1080p),Entertainment,http://38.250.174.39:8199/play/a03b/index.m3u8,no-https;ip-directa
 TNT Series Latin America Mexico (720p),Series,https://streaming.onnethn.com/TNT_SERIES/index.m3u8,vod-no-autorizado
