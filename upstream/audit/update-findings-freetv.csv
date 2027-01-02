@@ -690,8 +690,9 @@ Rai Scuola Ⓖ,Italy,https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont
 Rai Sport Ⓖ,Italy,https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet/4.0.5,url-sospechosa;fuera-de-region
 Turbo,Italy,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8,fuera-de-region
 Sportitalia Plus,Italy,https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8,fuera-de-region
-Travel TV,Italy,https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8,fuera-de-region
+Club TV,Italy,https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8,fuera-de-region
 Donna TV Ⓢ,Italy,https://5f11919dca3bd.streamlock.net/donnatv/donnatv/playlist.m3u8,fuera-de-region
+IlSole24OreTV,Italy,https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8,fuera-de-region
 SuperTennis,Italy,https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8,fuera-de-region
 Alma TV,Italy,https://5f11919dca3bd.streamlock.net/almatv/almatv/playlist.m3u8,fuera-de-region
 Radio 105 TV Ⓖ,Italy,https://live02-seg.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/index.m3u8,fuera-de-region
@@ -702,7 +703,6 @@ Radio KISS KISS TV,Italy,https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/pl
 Rai Radio 2 Visual Radio,Italy,https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=5674080&output=7&forceUserAgent=rainet/4.0.5,url-sospechosa;fuera-de-region
 RTL 102.5 Traffic,Italy,https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist.m3u8,fuera-de-region
 MAN-GA,Italy,https://c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/playlist.m3u,fuera-de-region
-Radio24-IlSole24OreTV,Italy,https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8,fuera-de-region
 BeJoy.Kids,Italy,https://stream.paroledivita.org/bejoy.m3u8,fuera-de-region
 Gambero Rosso,Italy,https://cdndirector.dailymotion.com/cdn/live/video/x9us6y4.m3u8?sec=h5bGwJYFZy9AO66NpfTxbhTni9e637DUu_SUPhn3MewWKmiD4Rmw0UuwfufSVb3G,fuera-de-region
 RadioFreccia,Italy,https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist.m3u8,fuera-de-region
@@ -718,6 +718,7 @@ Rai Italia Nord America,Italy,https://d3k8wzt41aflvx.cloudfront.net/RAIUSA/Live.
 Rai Italia Sud America,Italy,https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8,fuera-de-region
 Rai World Premium,Italy,https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8,fuera-de-region
 Sportitalia SOLOCALCIO Ⓖ,Italy,https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8,fuera-de-region
+BIKE Channel,Italy,https://streamcdnf45-018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8,fuera-de-region
 Radio Montecarlo TV Ⓖ,Italy,https://live02-seg.msr.cdn.mediaset.net/live/ch-bb/bb-clr.isml/index.m3u8,fuera-de-region
 Virgin Radio TV Ⓖ,Italy,https://live02-seg.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/index.m3u8,fuera-de-region
 Senato TV,Italy,https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8,fuera-de-region
